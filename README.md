@@ -47,6 +47,7 @@ The runtime that loads weights and serves inference. Model-agnostic means: works
 
 Route requests across models / runtimes / providers. The Funnel layer in a model-agnostic stack.
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** — MIT-licensed Go (Kratos) + React self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — Unified API across 100+ LLM providers. The reference for client-side routing.
 - **[OpenRouter](https://openrouter.ai/)** — Hosted multi-provider router with OpenAI-compatible API.
 - **[Portkey](https://github.com/Portkey-AI/gateway)** — Gateway with fallback, retry, load-balancing, semantic caching.
